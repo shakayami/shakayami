@@ -10,3 +10,6 @@ blackhole webgpu : https://blackhole-webgpu.shakayami.workers.dev/ ブラック�
 
 
 numberplace generator : https://numberplace.shakayami.workers.dev/ ナンプレが遊べる（問題は自動生成）
+
+
+ラングレー・アタック : https://langley.shakayami.workers.dev/ ラングレー形式の問題が遊べるゲーム
